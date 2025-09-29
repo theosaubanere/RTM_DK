@@ -1,0 +1,4450 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="urn:webprotege:ontology:8cdd653b-3f9c-49b0-9f82-ba594e0c65e8#"
+     xml:base="urn:webprotege:ontology:8cdd653b-3f9c-49b0-9f82-ba594e0c65e8"
+     xmlns:C3="fr/irit/ics/training/ontologies/estUtilis%C3%"
+     xmlns:C31="fr/irit/ics/training/ontologies/aPour%C3%89v%C3%"
+     xmlns:C32="fr/irit/ics/training/ontologies/reg%C3%A9n%C3%"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:ontologies="fr/irit/ics/training/ontologies/">
+    <owl:Ontology rdf:about="urn:webprotege:ontology:8cdd653b-3f9c-49b0-9f82-ba594e0c65e8"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SignalHorloge -->
+
+    <owl:ObjectProperty rdf:about="fr/irit/ics/training/ontologies/SignalHorloge"/>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/aPourCouleur -->
+
+    <owl:ObjectProperty rdf:about="fr/irit/ics/training/ontologies/aPourCouleur">
+        <rdfs:label xml:lang="fr">aPourCouleur</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/concerne -->
+
+    <owl:ObjectProperty rdf:about="fr/irit/ics/training/ontologies/concerne">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:label xml:lang="fr">aPourRéférence</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/contient -->
+
+    <owl:ObjectProperty rdf:about="fr/irit/ics/training/ontologies/contient">
+        <rdfs:label xml:lang="fr">contient</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/effectue -->
+
+    <owl:ObjectProperty rdf:about="fr/irit/ics/training/ontologies/effectue">
+        <rdfs:label xml:lang="fr">effectue</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/module -->
+
+    <owl:ObjectProperty rdf:about="fr/irit/ics/training/ontologies/module">
+        <rdfs:label xml:lang="fr">module</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/porte -->
+
+    <owl:ObjectProperty rdf:about="fr/irit/ics/training/ontologies/porte">
+        <rdfs:label xml:lang="fr">porte</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/respecte -->
+
+    <owl:ObjectProperty rdf:about="fr/irit/ics/training/ontologies/respecte">
+        <rdfs:label xml:lang="fr">respecte</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/transmet -->
+
+    <owl:ObjectProperty rdf:about="fr/irit/ics/training/ontologies/transmet">
+        <rdfs:label xml:lang="fr">transmet</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/contr%C3%B4le -->
+
+    <owl:ObjectProperty rdf:about="fr/irit/ics/training/ontologies/contr%C3%B4le">
+        <rdfs:label xml:lang="fr">contrôle</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/estUtilis%C3%A9Pour -->
+
+    <owl:ObjectProperty rdf:about="fr/irit/ics/training/ontologies/estUtilis%C3%A9Pour">
+        <rdfs:label xml:lang="fr">estUtiliséPour</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/re%C3%A7oit -->
+
+    <owl:ObjectProperty rdf:about="fr/irit/ics/training/ontologies/re%C3%A7oit">
+        <rdfs:label xml:lang="fr">reçoit</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/reg%C3%A9n%C3%A8re -->
+
+    <owl:ObjectProperty rdf:about="fr/irit/ics/training/ontologies/reg%C3%A9n%C3%A8re">
+        <rdfs:label xml:lang="fr">regénère</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/repr%C3%A9sente -->
+
+    <owl:ObjectProperty rdf:about="fr/irit/ics/training/ontologies/repr%C3%A9sente">
+        <rdfs:label xml:lang="fr">représente</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7 -->
+
+    <owl:ObjectProperty rdf:about="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7">
+        <rdfs:label xml:lang="fr">possède</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/aPourConfiguration -->
+
+    <owl:DatatypeProperty rdf:about="fr/irit/ics/training/ontologies/aPourConfiguration">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:label xml:lang="fr">aPourConfiguration</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/aPourDescription -->
+
+    <owl:DatatypeProperty rdf:about="fr/irit/ics/training/ontologies/aPourDescription">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:label xml:lang="fr">aPourDescription</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/aPour%C3%89v%C3%A8nement -->
+
+    <owl:DatatypeProperty rdf:about="fr/irit/ics/training/ontologies/aPour%C3%89v%C3%A8nement">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="fr/irit/ics/training/ontologies/Lanceur"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="fr">aPourÉvènement</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Antenne -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Antenne">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/EquipementDeT%C3%A9l%C3%A9mesureSol"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/transmet"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/SignalAnalogique"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">Antenne</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CalculsReedSolomon -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/CalculsReedSolomon">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/TraitementDuSignalNum%C3%A9rique"/>
+        <rdfs:label xml:lang="fr">CalculsReedSolomon</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Cellule -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Cellule">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/ComposantGraphique"/>
+        <rdfs:label xml:lang="fr">Cellule</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CelluleFS -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/CelluleFS">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/Cellule"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/aPourCouleur"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/Rouge"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/aPourCouleur"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/Vert"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/repr%C3%A9sente"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/%C3%89tatSynchronisationPrimaire"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">CelluleFS</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CelluleRS -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/CelluleRS">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/Cellule"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/repr%C3%A9sente"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/%C3%89tatCalculsReedSolomon"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ChaineDeTransmission1 -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/ChaineDeTransmission1">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/ChaineTransmission"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/contient"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/CortexR3Nominal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/contient"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/PCSETTERSNominal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">ChaineDeTransmission1</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ChaineDeTransmission2 -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/ChaineDeTransmission2">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/ChaineTransmission"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/contient"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/CortexR3Secours"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/contient"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/PCSETTERSSecours"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">ChaineDeTransmission2</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ChaineTransmission -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/ChaineTransmission">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/R%C3%A9seauT%C3%A9l%C3%A9mesureIntraStation"/>
+        <rdfs:label xml:lang="fr">ChaineDeTransmission</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Chronologie -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Chronologie">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCqWTtf9WAy7nCYR416yxt5"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/PhaseChronologie"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">Chronologie</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ComposantGraphique -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/ComposantGraphique">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:label xml:lang="fr">ComposantGraphique</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ConfigurationEquipement -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/ConfigurationEquipement">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:label xml:lang="fr">ConfigurationEquipement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CortexR3 -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/CortexR3">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/EquipementDeT%C3%A9l%C3%A9mesureSol"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/transmet"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/TramesCCSDS"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/re%C3%A7oit"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/SignalAnalogique"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/ModeFonctionnementCortexR3"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/NomPaquetT%C3%A9l%C3%A9gestionR3"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/effectue"/>
+                <owl:hasValue rdf:resource="fr/irit/ics/training/ontologies/SynchronisationPrimaire"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">CortexR3</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CortexR3Nominal -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/CortexR3Nominal">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/CortexR3"/>
+        <rdfs:label xml:lang="fr">CortexR3Nominal</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CortexR3Secours -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/CortexR3Secours">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/CortexR3"/>
+        <rdfs:label xml:lang="fr">CortexR3Secours</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Couleur -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Couleur">
+        <rdfs:label xml:lang="fr">Couleur</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/DocumentDeCampagne -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/DocumentDeCampagne">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R8brnwmtAfcv5zxybDeYvd3"/>
+        <rdfs:label xml:lang="fr">DocumentDeCampagne</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Ecran -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Ecran">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/P%C3%A9riph%C3%A9rique"/>
+        <rdfs:label xml:lang="fr">Ecran</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/FluxLocalisation -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/FluxLocalisation">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RB1od9kboXSJ8059lryt9F6"/>
+        <rdfs:label xml:lang="fr">FluxLocalisation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/FonctionCVD -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/FonctionCVD">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCeVWpqwAYOKyuwRoBW9vJd"/>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/FonctionCVI -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/FonctionCVI">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCeVWpqwAYOKyuwRoBW9vJd"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/effectue"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/CalculsReedSolomon"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/FonctionDEC -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/FonctionDEC">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCeVWpqwAYOKyuwRoBW9vJd"/>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/FonctionENRSS -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/FonctionENRSS">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCeVWpqwAYOKyuwRoBW9vJd"/>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/FonctionENRTM -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/FonctionENRTM">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCeVWpqwAYOKyuwRoBW9vJd"/>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/FonctionREJ -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/FonctionREJ">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCeVWpqwAYOKyuwRoBW9vJd"/>
+        <rdfs:label xml:lang="fr">FonctionREJ</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Instant -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Instant">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:label xml:lang="fr">Instant</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/KO -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/KO">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/%C3%89tat"/>
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/%C3%89tatTraitement"/>
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/%C3%89tat%C3%89quipement"/>
+        <rdfs:label xml:lang="fr">KO</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Lanceur -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Lanceur">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:label xml:lang="fr">Lanceur</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/MXBF -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/MXBF">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/EquipementDeT%C3%A9l%C3%A9mesureSol"/>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/MXRF -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/MXRF">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/EquipementDeT%C3%A9l%C3%A9mesureSol"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/ModeFonctionnementMXRF"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">MXRF</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Middleware -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Middleware">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R86C7dViIdNKHfdCKhdMcQN"/>
+        <rdfs:label xml:lang="fr">Middleware</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ModeFonctionnementCortexR3 -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/ModeFonctionnementCortexR3">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/ConfigurationEquipement"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/concerne"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/CortexR3"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">ModeFonctionnementCortexR3</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ModeFonctionnementMXRF -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/ModeFonctionnementMXRF">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/ConfigurationEquipement"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/concerne"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/MXRF"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">ModeFonctionnementMXRF</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/OK -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/OK">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/%C3%89tat"/>
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/%C3%89tatTraitement"/>
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/%C3%89tat%C3%89quipement"/>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/PCSETTERSNominal -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/PCSETTERSNominal">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/PCSETTERSStation"/>
+        <rdfs:label xml:lang="fr">PCSETTERSNominal</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/PCSETTERSSecours -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/PCSETTERSSecours">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/PCSETTERSStation"/>
+        <rdfs:label xml:lang="fr">PCSETTERSSecours</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/PCSETTERSStation -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/PCSETTERSStation">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/EquipementDeT%C3%A9l%C3%A9mesureSol"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/re%C3%A7oit"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/TramesCCSDS"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">PCSETTERSStation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/PhaseChronologie -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/PhaseChronologie">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCqWTtf9WAy7nCYR416yxt5"/>
+        <rdfs:label xml:lang="fr">PhaseChronologie</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Polarisation -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Polarisation">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/Caract%C3%A9ristiqueSignalAnalogique"/>
+        <rdfs:label xml:lang="fr">Polarisation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Porteuse -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Porteuse">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/SignalAnalogique"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/contient"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/SignalDonn%C3%A9es"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">Porteuse</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Propulseur -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Propulseur">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/ModuleM%C3%A9caniqueLanceur"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/porte"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/%C3%89metteurT%C3%A9l%C3%A9mesureSuppl%C3%A9mentaire"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">Propulseur</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Rouge -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Rouge">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/Couleur"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/repr%C3%A9sente"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/CalculsRS%C3%89chou%C3%A9s"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/repr%C3%A9sente"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/SynchronisationPrimaire%C3%89chou%C3%A9e"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">Rouge</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Sigle -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Sigle">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/%C3%89l%C3%A9mentTextuel"/>
+        <rdfs:label xml:lang="fr">Sigle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Signal -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Signal">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/SignalSurBruit"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">SignalÉlectronique</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SignalAnalogique -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/SignalAnalogique">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/Signal"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/Fr%C3%A9quence"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/TypeDeVariabilit%C3%A9"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">SignalAnalogique</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SignalHorloge -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/SignalHorloge">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/SignalNum%C3%A9rique"/>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SignalSurBruit -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/SignalSurBruit">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCrCn9L2shYEZqUCCC1sxlq"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/contr%C3%B4le"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/Qualit%C3%A9Transmission"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/StationAval -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/StationAval">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/StationT%C3%A9l%C3%A9mesure"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/MXBF"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">StationAval</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/StationCNES -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/StationCNES">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/StationAval"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:hasValue rdf:resource="fr/irit/ics/training/ontologies/SynoptiqueStationCNES"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">StationCNES</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/StationCentrale -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/StationCentrale">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/StationT%C3%A9l%C3%A9mesure"/>
+        <rdfs:label xml:lang="fr">StationCentrale</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/StationNonCNES -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/StationNonCNES">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/StationAval"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:hasValue rdf:resource="fr/irit/ics/training/ontologies/SynoptiqueStationNonCNES"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">StationNonCNES</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SynchronisationPrimaire -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/SynchronisationPrimaire">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/TraitementDuSignalNum%C3%A9rique"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/reg%C3%A9n%C3%A8re"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/SignalHorloge"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SynchronisationSecondaire -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/SynchronisationSecondaire">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/TraitementDuSignalNum%C3%A9rique"/>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/TempsStation -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/TempsStation">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/EquipementDeT%C3%A9l%C3%A9mesureSol"/>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/TraitementDuSignalAnalogique -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/TraitementDuSignalAnalogique">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R8PgofHhiQ4eRIB6xUM1tI"/>
+        <rdfs:label xml:lang="fr">TraitementSignalAnalogique</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/TramesCCSDS -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/TramesCCSDS">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/SignalNum%C3%A9rique"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/contient"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/SignalHorloge"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/contient"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/SignalDonn%C3%A9es"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/Int%C3%A9grit%C3%A9"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">TramesCCSDS</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/TrigrammeREGATES -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/TrigrammeREGATES">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RGzuY5bXXYpeOxnKge8qlK"/>
+        <rdfs:label xml:lang="fr">Trigramme</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ValeurSignalSurBruit -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/ValeurSignalSurBruit">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/Cellule"/>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Vert -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Vert">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/Couleur"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/repr%C3%A9sente"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/CalculsRSR%C3%A9ussis"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/repr%C3%A9sente"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/SynchronisationPrimaireR%C3%A9ussie"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">Vert</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/%C3%89tat -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/%C3%89tat">
+        <rdfs:label xml:lang="fr">État</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/%C3%89tatCalculsReedSolomon -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/%C3%89tatCalculsReedSolomon">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/%C3%89tatTraitement"/>
+        <rdfs:label xml:lang="fr">ÉtatCalculsReedSolomon</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/%C3%89tatSynchronisationPrimaire -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/%C3%89tatSynchronisationPrimaire">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/%C3%89tatTraitement"/>
+        <rdfs:label xml:lang="fr">ÉtatSynchronisationPrimaire</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/%C3%89tatTraitement -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/%C3%89tatTraitement">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/%C3%89tat"/>
+        <rdfs:label xml:lang="fr">ÉtatTraitement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/%C3%89l%C3%A9mentTextuel -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/%C3%89l%C3%A9mentTextuel">
+        <rdfs:label>ÉlémentTextuel</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/%C3%89metteurT%C3%A9l%C3%A9mesurePrincipal -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/%C3%89metteurT%C3%A9l%C3%A9mesurePrincipal">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/EquipementDeT%C3%A9l%C3%A9mesureBord"/>
+        <rdfs:label xml:lang="fr">ÉmetteurTélémesurePrincipal</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/%C3%89metteurT%C3%A9l%C3%A9mesureSuppl%C3%A9mentaire -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/%C3%89metteurT%C3%A9l%C3%A9mesureSuppl%C3%A9mentaire">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/EquipementDeT%C3%A9l%C3%A9mesureBord"/>
+        <rdfs:label xml:lang="fr">ÉmetteurTélémesureSupplémentaire</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/%C3%89quipementT%C3%A9l%C3%A9mesure -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/%C3%89quipementT%C3%A9l%C3%A9mesure">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RDFKlZxObVZMBLZK5KSez5s"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/ConfigurationEquipement"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/ModeT%C3%A9l%C3%A9gestion"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">ÉquipementTélémesure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/%C3%89tat%C3%89quipement -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/%C3%89tat%C3%89quipement">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/%C3%89tat"/>
+        <rdfs:label xml:lang="fr">ÉtatÉquipement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/BlocTrameT%C3%A9l%C3%A9mesure -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/BlocTrameT%C3%A9l%C3%A9mesure">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/Caract%C3%A9ristiqueSignalNum%C3%A9rique"/>
+        <rdfs:label xml:lang="fr">BlocTrame</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CalculsRS%C3%89chou%C3%A9s -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/CalculsRS%C3%89chou%C3%A9s">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CalculsRSR%C3%A9ussis -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/CalculsRSR%C3%A9ussis">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Caract%C3%A9ristiqueSignalAnalogique -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Caract%C3%A9ristiqueSignalAnalogique">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCrCn9L2shYEZqUCCC1sxlq"/>
+        <rdfs:label xml:lang="fr">CaractéristiqueSignalAnalogique</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Caract%C3%A9ristiqueSignalNum%C3%A9rique -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Caract%C3%A9ristiqueSignalNum%C3%A9rique">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCrCn9L2shYEZqUCCC1sxlq"/>
+        <rdfs:label xml:lang="fr">CaractéristiqueSignalNumérique</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Cr%C3%A9neau -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Cr%C3%A9neau">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCqWTtf9WAy7nCYR416yxt5"/>
+        <rdfs:label xml:lang="fr">Créneau</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/D%C3%A9commutation -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/D%C3%A9commutation">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/TraitementDuSignalNum%C3%A9rique"/>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/EquipementDeT%C3%A9l%C3%A9mesureBord -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/EquipementDeT%C3%A9l%C3%A9mesureBord">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/%C3%89quipementT%C3%A9l%C3%A9mesure"/>
+        <rdfs:label xml:lang="fr">ÉquipementTélémesureBord</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/EquipementDeT%C3%A9l%C3%A9mesureSol -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/EquipementDeT%C3%A9l%C3%A9mesureSol">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/%C3%89quipementT%C3%A9l%C3%A9mesure"/>
+        <rdfs:label xml:lang="fr">ÉquipementTélémesureSol</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/FluxT%C3%A9l%C3%A9mesure -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/FluxT%C3%A9l%C3%A9mesure">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RB1od9kboXSJ8059lryt9F6"/>
+        <rdfs:label xml:lang="fr">FluxTélémesure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/FonctionM%C3%A9tier -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/FonctionM%C3%A9tier">
+        <rdfs:label>FonctionMétier</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Fr%C3%A9quence -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Fr%C3%A9quence">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/Caract%C3%A9ristiqueSignalAnalogique"/>
+        <rdfs:label xml:lang="fr">Fréquence</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Int%C3%A9grit%C3%A9 -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Int%C3%A9grit%C3%A9">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/Caract%C3%A9ristiqueSignalNum%C3%A9rique"/>
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Intégrité</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/InterfaceOp%C3%A9rateurLogicielle -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/InterfaceOp%C3%A9rateurLogicielle">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RjDuH4nhA8GnccV5jbkhhB"/>
+        <rdfs:label xml:lang="fr">InterfaceOpérateurLogicielle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/%C3%89l%C3%A9mentTextuel"/>
+        <rdfs:label xml:lang="fr">MessageDeDécommutation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/MessageT%C3%A9l%C3%A9mesure -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/MessageT%C3%A9l%C3%A9mesure">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/FluxT%C3%A9l%C3%A9mesure"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/module"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/Porteuse"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ModeT%C3%A9l%C3%A9gestion -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/ModeT%C3%A9l%C3%A9gestion">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/ConfigurationEquipement"/>
+        <rdfs:label xml:lang="fr">ModeTélégestion</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ModuleM%C3%A9caniqueLanceur -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/ModuleM%C3%A9caniqueLanceur">
+        <rdfs:label xml:lang="fr">ModuleMécaniqueLanceur</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/NomPaquetT%C3%A9l%C3%A9gestionR3 -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/NomPaquetT%C3%A9l%C3%A9gestionR3">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/ConfigurationEquipement"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/concerne"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/CortexR3"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/concerne"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/Lanceur"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">NomPaquetTélégestionR3</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/P%C3%A9riph%C3%A9rique -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/P%C3%A9riph%C3%A9rique">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RjDuH4nhA8GnccV5jbkhhB"/>
+        <rdfs:label xml:lang="fr">Périphérique</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Proc%C3%A9dureOp%C3%A9rationnelle -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Proc%C3%A9dureOp%C3%A9rationnelle">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R8brnwmtAfcv5zxybDeYvd3"/>
+        <rdfs:label xml:lang="fr">ProcédureOpérationnelle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Qualit%C3%A9Transmission -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Qualit%C3%A9Transmission">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCrCn9L2shYEZqUCCC1sxlq"/>
+        <rdfs:label xml:lang="fr">QualitéTransmission</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/R%C3%A9seauLocalisation -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/R%C3%A9seauLocalisation">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R8ERUdwgvR7Q0InscDTojIf"/>
+        <rdfs:label xml:lang="fr">RéseauLocalisation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/R%C3%A9seauT%C3%A9l%C3%A9mesure -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/R%C3%A9seauT%C3%A9l%C3%A9mesure">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R8ERUdwgvR7Q0InscDTojIf"/>
+        <rdfs:label xml:lang="fr">RéseauTélémesure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/R%C3%A9seauT%C3%A9l%C3%A9mesureInterStations -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/R%C3%A9seauT%C3%A9l%C3%A9mesureInterStations">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/R%C3%A9seauT%C3%A9l%C3%A9mesure"/>
+        <rdfs:label xml:lang="fr">RéseauTélémesureInterStations</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/R%C3%A9seauT%C3%A9l%C3%A9mesureIntraStation -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/R%C3%A9seauT%C3%A9l%C3%A9mesureIntraStation">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/R%C3%A9seauT%C3%A9l%C3%A9mesure"/>
+        <rdfs:label xml:lang="fr">RéseauTélémesureIntraStation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SignalDonn%C3%A9es -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/SignalDonn%C3%A9es">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/SignalNum%C3%A9rique"/>
+        <rdfs:label xml:lang="fr">SignalDonnées</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SignalNum%C3%A9rique -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/SignalNum%C3%A9rique">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/Signal"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/respecte"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/TrameT%C3%A9l%C3%A9mesure"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/SignalHorloge"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/BlocTrameT%C3%A9l%C3%A9mesure"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">SignalNumérique</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/StationT%C3%A9l%C3%A9mesure -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/StationT%C3%A9l%C3%A9mesure">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RB1Y7JhN8qvqMFjdmDbVZpe"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/Antenne"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/CortexR3"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/MXRF"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/PCSETTERSStation"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/TempsStation"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">StationTélémesure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SynchronisationPrimaire%C3%89chou%C3%A9e -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/SynchronisationPrimaire%C3%89chou%C3%A9e">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SynchronisationPrimaireR%C3%A9ussie -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/SynchronisationPrimaireR%C3%A9ussie">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/TraitementDuSignalNum%C3%A9rique -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/TraitementDuSignalNum%C3%A9rique">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R8PgofHhiQ4eRIB6xUM1tI"/>
+        <rdfs:label xml:lang="fr">TraitementSignalNumérique</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/TrameT%C3%A9l%C3%A9mesure -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/TrameT%C3%A9l%C3%A9mesure">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R8WxD5M0wnMQ5SG22Gs6gAU"/>
+        <rdfs:label xml:lang="fr">ProtocoleLiaisonDonnéesSpatiales</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/TypeDeVariabilit%C3%A9 -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/TypeDeVariabilit%C3%A9">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/Caract%C3%A9ristiqueSignalNum%C3%A9rique"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/concerne"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/Fr%C3%A9quence"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">TypeDeVariabilité</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Visibilit%C3%A9 -->
+
+    <owl:Class rdf:about="fr/irit/ics/training/ontologies/Visibilit%C3%A9">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCqWTtf9WAy7nCYR416yxt5"/>
+        <rdfs:label xml:lang="fr">Visibilité</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCHVLcvULc8zhfOUnxhSiEa"/>
+        <rdfs:label xml:lang="fr">RenduVisuelÉtatÉquipement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R7ja1pBJDGXsjRS1SEgOCE5 -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R7ja1pBJDGXsjRS1SEgOCE5">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R8brnwmtAfcv5zxybDeYvd3"/>
+        <rdfs:label xml:lang="fr">FichierInformatique</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R7tViRbRhzJQUvjUuecOl35 -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R7tViRbRhzJQUvjUuecOl35">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RB1Y7JhN8qvqMFjdmDbVZpe"/>
+        <rdfs:label xml:lang="fr">CentreDeContrôle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R86C7dViIdNKHfdCKhdMcQN -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R86C7dViIdNKHfdCKhdMcQN">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RBrOHM0Sh5rl70ir4bq01MN"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RjDuH4nhA8GnccV5jbkhhB"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">Logiciel</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R86XjWtD8gwQwOvjSFKR3sf -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R86XjWtD8gwQwOvjSFKR3sf">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RDFKlZxObVZMBLZK5KSez5s"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/R86C7dViIdNKHfdCKhdMcQN"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">SystèmeDeMonitoringEtContrôle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R87BGE2CKkbGEIdFaUXE20D -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R87BGE2CKkbGEIdFaUXE20D">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RDFKlZxObVZMBLZK5KSez5s"/>
+        <rdfs:label xml:lang="fr">Serveur</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R8AmWxHvKL0B80wZgQz1Fgw -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R8AmWxHvKL0B80wZgQz1Fgw">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R86C7dViIdNKHfdCKhdMcQN"/>
+        <rdfs:label xml:lang="fr">SousSystèmeLogiciel</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R8ERUdwgvR7Q0InscDTojIf -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R8ERUdwgvR7Q0InscDTojIf">
+        <rdfs:label xml:lang="fr">RéseauTélécommunication</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R8PgofHhiQ4eRIB6xUM1tI -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R8PgofHhiQ4eRIB6xUM1tI">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:label xml:lang="fr">TraitementSignalÉlectronique</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R8WxD5M0wnMQ5SG22Gs6gAU -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R8WxD5M0wnMQ5SG22Gs6gAU">
+        <rdfs:label xml:lang="fr">ProtocoleInformatique</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R8brnwmtAfcv5zxybDeYvd3 -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R8brnwmtAfcv5zxybDeYvd3">
+        <rdfs:label xml:lang="fr">Document</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R91Yb6QzsyElc4DnRzBOMWo -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R91Yb6QzsyElc4DnRzBOMWo">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCqWTtf9WAy7nCYR416yxt5"/>
+        <rdfs:label xml:lang="fr">PhaseDeCampagneDeLacement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R9D3jYxcuACuoo0IBU2Amit -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R9D3jYxcuACuoo0IBU2Amit">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R8WxD5M0wnMQ5SG22Gs6gAU"/>
+        <rdfs:label xml:lang="fr">ProtocoleRéseau</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RB1Y7JhN8qvqMFjdmDbVZpe -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RB1Y7JhN8qvqMFjdmDbVZpe">
+        <rdfs:label xml:lang="fr">Infrastructure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RB1od9kboXSJ8059lryt9F6 -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RB1od9kboXSJ8059lryt9F6">
+        <rdfs:label xml:lang="fr">Flux</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RBS2NCJdyMNmn3Eq385oBmk -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RBS2NCJdyMNmn3Eq385oBmk">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCqWTtf9WAy7nCYR416yxt5"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/R91Yb6QzsyElc4DnRzBOMWo"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">CampagneDeLancement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RBjWkljTuqkU3fuNz4mpYHh -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RBjWkljTuqkU3fuNz4mpYHh">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/ComposantGraphique"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/concerne"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/StationT%C3%A9l%C3%A9mesure"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/concerne"/>
+                <owl:hasValue rdf:resource="fr/irit/ics/training/ontologies/REGATES"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">Synoptique</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/InterfaceOp%C3%A9rateurLogicielle"/>
+        <rdfs:label xml:lang="fr">ZoneInterface</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RBrOHM0Sh5rl70ir4bq01MN -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RBrOHM0Sh5rl70ir4bq01MN">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/FonctionM%C3%A9tier"/>
+        <rdfs:label xml:lang="fr">FonctionLogicielle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RCHVLcvULc8zhfOUnxhSiEa -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RCHVLcvULc8zhfOUnxhSiEa">
+        <rdfs:label xml:lang="fr">DesignGraphique</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RCLuyC6hwlIGLAIY3dF3Msw -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RCLuyC6hwlIGLAIY3dF3Msw">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/Lanceur"/>
+        <rdfs:label xml:lang="fr">LanceurMoyen</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RCeVWpqwAYOKyuwRoBW9vJd -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RCeVWpqwAYOKyuwRoBW9vJd">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/FonctionM%C3%A9tier"/>
+        <rdfs:label xml:lang="fr">FonctionTélémesure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RCo2cNpEDxF5ih99j069yXJ -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RCo2cNpEDxF5ih99j069yXJ">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RB1Y7JhN8qvqMFjdmDbVZpe"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/StationCNES"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/StationCentrale"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/StationNonCNES"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/R7tViRbRhzJQUvjUuecOl35"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/R86XjWtD8gwQwOvjSFKR3sf"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RDFKlZxObVZMBLZK5KSez5s"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">CentreSpatial</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RCqWTtf9WAy7nCYR416yxt5 -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RCqWTtf9WAy7nCYR416yxt5">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:label xml:lang="fr">IntervalleDeTemps</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RCrCn9L2shYEZqUCCC1sxlq -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RCrCn9L2shYEZqUCCC1sxlq">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:label xml:lang="fr">CaractéristiqueSignalÉlectronique</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RDFKlZxObVZMBLZK5KSez5s -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RDFKlZxObVZMBLZK5KSez5s">
+        <rdfs:label xml:lang="fr">SystèmeInformatique</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RGzuY5bXXYpeOxnKge8qlK -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RGzuY5bXXYpeOxnKge8qlK">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/%C3%89l%C3%A9mentTextuel"/>
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/RCHVLcvULc8zhfOUnxhSiEa"/>
+        <rdfs:label xml:lang="fr">Libelle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RafwhU4ISfHCZfNXHeAOiV -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RafwhU4ISfHCZfNXHeAOiV">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R8WxD5M0wnMQ5SG22Gs6gAU"/>
+        <rdfs:label xml:lang="fr">ProtocoleTemps</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RjDuH4nhA8GnccV5jbkhhB -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RjDuH4nhA8GnccV5jbkhhB">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/RSWySHOucpixl7pQStO3c7"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RGzuY5bXXYpeOxnKge8qlK"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="fr">InterfaceOpérateur</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RqZHm54S5qdvjR8gw4WqIF -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RqZHm54S5qdvjR8gw4WqIF">
+        <rdfs:subClassOf rdf:resource="fr/irit/ics/training/ontologies/Lanceur"/>
+        <rdfs:label xml:lang="fr">LanceurLourd</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/AME -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/AME">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdfs:label xml:lang="fr">AME</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/AOS -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/AOS">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Instant"/>
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/concerne"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/Signal"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/concerne"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/Visibilit%C3%A9"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdfs:label xml:lang="fr">AOS</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ASN -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/ASN">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/TrigrammeREGATES"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Ascension"/>
+        <rdfs:label xml:lang="fr">ASN</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/AlarmeDebug -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/AlarmeDebug">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">AlarmeDebug</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/AlarmeGrave -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/AlarmeGrave">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">AlarmeGrave</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/AlarmeInformatif -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/AlarmeInformatif">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">AlarmeInformatif</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/AlarmeWarning -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/AlarmeWarning">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">AlarmeWarning</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/AllAPU -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/AllAPU">
+        <rdfs:label xml:lang="fr">AllAPU</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/AllAPUR -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/AllAPUR">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Ariane6"/>
+        <rdfs:label xml:lang="fr">AllAPUR</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/AllP120 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/AllP120">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">AllP120</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/AllVinci -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/AllVinci">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Ariane6"/>
+        <rdfs:label xml:lang="fr">AllVinci</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/AllZ40 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/AllZ40">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">AllZ40</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/AnalyseMission -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/AnalyseMission">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/DocumentDeCampagne"/>
+        <rdfs:label xml:lang="fr">AnalyseMission</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/AntenneAval -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/AntenneAval">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Antenne"/>
+        <rdfs:label xml:lang="fr">AntenneAval</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Ariane6 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Ariane6">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RqZHm54S5qdvjR8gw4WqIF"/>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Allumage APU</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Allumage APU Retry</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Allumage Vinci</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Exctinction Vinci</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Extinction Vulcain</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fin de la compensation APU</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Séparation C.U.</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Séparation CU. 2</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Séparation Coiffe</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Séparation ESR</C31:A8nement>
+        <rdfs:label xml:lang="fr">Ariane 6</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Ascension -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Ascension">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/StationCNES"/>
+        <rdfs:label xml:lang="fr">Ascension</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/BER -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/BER">
+        <rdfs:label xml:lang="fr">BER</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Bermudes -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Bermudes">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/StationCNES"/>
+        <rdfs:label xml:lang="fr">Bermudes</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/BoucleCourte -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/BoucleCourte">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/ModeFonctionnementMXRF"/>
+        <rdfs:label xml:lang="fr">BoucleCourte</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/BoucleLanceur -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/BoucleLanceur">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/ModeFonctionnementMXRF"/>
+        <rdfs:label xml:lang="fr">BoucleLanceur</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/BoutonControleStation -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/BoutonControleStation">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <rdfs:label xml:lang="fr">BoutonControleStation</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CCSDS -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CCSDS">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/TrameT%C3%A9l%C3%A9mesure"/>
+        <rdfs:label xml:lang="fr">CCSDS</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CI -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CI">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdfs:label xml:lang="fr">CI</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CST -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CST">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/TrigrammeREGATES"/>
+        <rdfs:label xml:lang="fr">CST</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CTA-X -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CTA-X">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdfs:label xml:lang="fr">CTA-X</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CTTM -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CTTM">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdfs:label xml:lang="fr">CTTM</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CVD -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CVD">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/FluxT%C3%A9l%C3%A9mesure"/>
+        <rdfs:label xml:lang="fr">CVD</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CVI -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CVI">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/FluxT%C3%A9l%C3%A9mesure"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/EnTetePrimaire"/>
+        <rdfs:label xml:lang="fr">CVI</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CalculReedSolomon -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CalculReedSolomon">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/TraitementDuSignalNum%C3%A9rique"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/contr%C3%B4le"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/Int%C3%A9grit%C3%A9"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdfs:label xml:lang="fr">CalculReedSolomon</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CanalA -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CanalA">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">CanalA</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CanalB -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CanalB">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">CanalB</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CelluleEmissionCVI -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CelluleEmissionCVI">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionPCSETTERS"/>
+        <rdfs:label xml:lang="fr">CelluleEmissionCVI</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CelluleFirstSynchronisation -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CelluleFirstSynchronisation">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/SynchronisationPrimaire"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionPCSETTERS"/>
+        <rdfs:label xml:lang="fr">CelluleFS</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CelluleRS -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CelluleRS">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionPCSETTERS"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CelluleSynchroTrame -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CelluleSynchroTrame">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionPCSETTERS"/>
+        <rdfs:label xml:lang="fr">CelluleSynchroTrame</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ChaineTransmissionNominale -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/ChaineTransmissionNominale">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/ChaineTransmission"/>
+        <ontologies:contient rdf:resource="fr/irit/ics/training/ontologies/CortexR3N"/>
+        <ontologies:contient rdf:resource="fr/irit/ics/training/ontologies/PCSETTERSStationN"/>
+        <rdfs:label xml:lang="fr">ChaineTransmission1</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ChaineTransmissionSecours -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/ChaineTransmissionSecours">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/ChaineTransmission"/>
+        <ontologies:contient rdf:resource="fr/irit/ics/training/ontologies/CortexR3S"/>
+        <ontologies:contient rdf:resource="fr/irit/ics/training/ontologies/PCSETTERSStationS"/>
+        <rdfs:label xml:lang="fr">ChaineTransmission2</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ChronologiePositive -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/ChronologiePositive">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Chronologie"/>
+        <rdfs:label xml:lang="fr">ChronologiePositive</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ChronologiePositiveRGVega-C -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/ChronologiePositiveRGVega-C">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/PhaseChronologie"/>
+        <rdfs:label xml:lang="fr">ChronologiePositiveRGVega-C</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Compteur -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Compteur">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/BlocTrameT%C3%A9l%C3%A9mesure"/>
+        <rdfs:label xml:lang="fr">Compteur</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CompteurCanal -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CompteurCanal">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/BlocTrameT%C3%A9l%C3%A9mesure"/>
+        <rdfs:label xml:lang="fr">CompteurCanal</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CompteurTrame -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CompteurTrame">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/BlocTrameT%C3%A9l%C3%A9mesure"/>
+        <rdfs:label xml:lang="fr">CompteurTrame</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ConfigurationInvalide -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/ConfigurationInvalide">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">ÉtatConfigurationInvalide</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ConfigurationNOK -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/ConfigurationNOK">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/ConfigurationEquipement"/>
+        <rdfs:label xml:lang="fr">ConfigurationNOK</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ConfigurationOK -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/ConfigurationOK">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/ConfigurationEquipement"/>
+        <rdfs:label xml:lang="fr">ConfigurationOK</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CortexR3N -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CortexR3N">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/CortexR3"/>
+        <rdfs:label xml:lang="fr">CortexR3N</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CortexR3RemplaceRTR-PTM -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CortexR3RemplaceRTR-PTM">
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/concerne"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/CortexR3"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CortexR3RemplaceRTR-PTM</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CortexR3S -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CortexR3S">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/CortexR3"/>
+        <rdfs:label xml:lang="fr">CortexR3S</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/DO -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/DO">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/FluxLocalisation"/>
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdfs:label xml:lang="fr">DO</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/DeorbAll -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/DeorbAll">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">DeorbAll</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/DeorbExt -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/DeorbExt">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">DeorbExt</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/DisqueEtatEquiment -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/DisqueEtatEquiment">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionCortexR3"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionMXBF"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionMXRF"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionPCSETTERS"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionTempsStation"/>
+        <rdfs:label xml:lang="fr">DisqueEtatEquiment</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ETBLA -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/ETBLA">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Chronologie"/>
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdfs:label xml:lang="fr">ETBLA</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/EmissionRFCortexR3OFF -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/EmissionRFCortexR3OFF">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">EmissionRFCortexR3OFF</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/EmissionRFCortexR3ON -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/EmissionRFCortexR3ON">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">EmissionRFCortexR3ON</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/EnTetePrimaire -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/EnTetePrimaire">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/BlocTrameT%C3%A9l%C3%A9mesure"/>
+        <rdfs:label xml:lang="fr">EnTetePrimaire</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/EnTeteSecondaire -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/EnTeteSecondaire">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/BlocTrameT%C3%A9l%C3%A9mesure"/>
+        <rdfs:label xml:lang="fr">EnTeteSecondaire</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/EndMission -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/EndMission">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">EndMission</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/EnvoiTrameCVI -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/EnvoiTrameCVI">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">EnvoiTrameCVI</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/EnvoiTrameFail -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/EnvoiTrameFail">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">EnvoiTrameFail</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/EnvoiTrameOFF -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/EnvoiTrameOFF">
+        <rdfs:label xml:lang="fr">EnvoiTrameOFF</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/EnvoiTrameTest -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/EnvoiTrameTest">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">EnvoiTrameTest</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Erreur -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Erreur">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">ÉtatErreur</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/EssaiMesure -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/EssaiMesure">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/ModeT%C3%A9l%C3%A9gestion"/>
+        <rdfs:label xml:lang="fr">EssaiMesure</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Exploitation -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Exploitation">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R8AmWxHvKL0B80wZgQz1Fgw"/>
+        <rdfs:label xml:lang="fr">Exploitation</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ExtVinci -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/ExtVinci">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Ariane6"/>
+        <rdfs:label xml:lang="fr">ExtVinci</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ExtVulc -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/ExtVulc">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Ariane6"/>
+        <rdfs:label xml:lang="fr">ExtVulc</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/FMR-105C -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/FMR-105C">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Proc%C3%A9dureOp%C3%A9rationnelle"/>
+        <rdfs:label xml:lang="fr">FMR-105C</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/FS -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/FS">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/SynchronisationPrimaire"/>
+        <rdfs:label xml:lang="fr">FS</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/FSL -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/FSL">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdfs:label xml:lang="fr">FSL</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/FUELPASV -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/FUELPASV">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">FUELPASV</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/FinComp -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/FinComp">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Ariane6"/>
+        <rdfs:label xml:lang="fr">FinComp</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Fixe -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Fixe">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/TypeDeVariabilit%C3%A9"/>
+        <rdfs:label xml:lang="fr">Fixe</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/FonctionCVD -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/FonctionCVD">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RCeVWpqwAYOKyuwRoBW9vJd"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/FonctionCVI -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/FonctionCVI">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RCeVWpqwAYOKyuwRoBW9vJd"/>
+        <ontologies:effectue rdf:resource="fr/irit/ics/training/ontologies/CalculReedSolomon"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/FonctionDEC -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/FonctionDEC">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RCeVWpqwAYOKyuwRoBW9vJd"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/FonctionENRSS -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/FonctionENRSS">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RCeVWpqwAYOKyuwRoBW9vJd"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/FonctionENRTM -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/FonctionENRTM">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RCeVWpqwAYOKyuwRoBW9vJd"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/FonctionREJEU -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/FonctionREJEU">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RCeVWpqwAYOKyuwRoBW9vJd"/>
+        <rdfs:label xml:lang="fr">FonctionREJEU</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/FonctionTLG -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/FonctionTLG">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RCeVWpqwAYOKyuwRoBW9vJd"/>
+        <rdfs:label xml:lang="fr">FonctionTLG</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/FriseChronologique -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/FriseChronologique">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <rdfs:label xml:lang="fr">FriseChronologique</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/GAL -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/GAL">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/TrigrammeREGATES"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/StationTelemesureGalliot"/>
+        <rdfs:label xml:lang="fr">GAL</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/GASPASV -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/GASPASV">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">GASPASV</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/GAT -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/GAT">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/TrigrammeREGATES"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Gatineau"/>
+        <rdfs:label xml:lang="fr">GAT</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Gatineau -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Gatineau">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/StationNonCNES"/>
+        <rdfs:label xml:lang="fr">Gatineau</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/H0 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/H0">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Instant"/>
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdfs:label xml:lang="fr">H0</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/H0BaseDeLancement -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/H0BaseDeLancement">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Instant"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/TempsStation"/>
+        <rdfs:label xml:lang="fr">H0BaseDeLancement</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/H0Central -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/H0Central">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Instant"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/PCSETTERSSET"/>
+        <rdfs:label xml:lang="fr">H0Central</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/H0DTN -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/H0DTN">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Instant"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/PCSETTERSSET"/>
+        <rdfs:label xml:lang="fr">H0DTN</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/H0Lancement -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/H0Lancement">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Instant"/>
+        <rdfs:label xml:lang="fr">H0Lancement</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/H0Local -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/H0Local">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Instant"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/TempsStation"/>
+        <rdfs:label xml:lang="fr">H0Local</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/H0Supervision -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/H0Supervision">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Instant"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/TempsStation"/>
+        <rdfs:label xml:lang="fr">H0Supervision</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/HistoriqueMTAs -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/HistoriqueMTAs">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/MTA"/>
+        <rdfs:label xml:lang="fr">HistoriqueMTAs</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ID -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/ID">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/BlocTrameT%C3%A9l%C3%A9mesure"/>
+        <rdfs:label xml:lang="fr">ID</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/IO -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/IO">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdfs:label xml:lang="fr">IO</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/J0 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/J0">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Chronologie"/>
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdfs:label xml:lang="fr">J0</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/JDB -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/JDB">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <rdfs:label xml:lang="fr">JDB</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/KASSAV -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/KASSAV">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/%C3%89metteurT%C3%A9l%C3%A9mesureSuppl%C3%A9mentaire"/>
+        <C3:A9Pour rdf:resource="fr/irit/ics/training/ontologies/Ariane6"/>
+        <rdfs:label xml:lang="fr">KASSAV</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/LBV -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/LBV">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/TrigrammeREGATES"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Libreville"/>
+        <rdfs:label xml:lang="fr">LBV</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/LLPM -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/LLPM">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Propulseur"/>
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdfs:label xml:lang="fr">LLPM</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/LOS -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/LOS">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Instant"/>
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/concerne"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/Signal"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/concerne"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/Visibilit%C3%A9"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdfs:label xml:lang="fr">LOS</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/LabelConfigurationEquipement -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/LabelConfigurationEquipement">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/concerne"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/ConfigurationEquipement"/>
+            </owl:Restriction>
+        </rdf:type>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/PTE"/>
+        <rdfs:label xml:lang="fr">LabelConfigurationEquipement</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/LabelCortexR3 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/LabelCortexR3">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">LabelCortexR3</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/LabelEnCours -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/LabelEnCours">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">LabelEnCours</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/LabelEnregistrementSS -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/LabelEnregistrementSS">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/FonctionENRSS"/>
+        <rdfs:label xml:lang="fr">LabelEnregistrementSS</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/LabelEnregistrementTM -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/LabelEnregistrementTM">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/FonctionENRTM"/>
+        <rdfs:label xml:lang="fr">LabelEnregistrementTM</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/LabelInactif -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/LabelInactif">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">LabelInactif</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/LabelRejeu -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/LabelRejeu">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/FonctionREJEU"/>
+        <rdfs:label xml:lang="fr">LabelRejeu</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/LabelRunning -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/LabelRunning">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">LabelRunning</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/LabelUnknown -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/LabelUnknown">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">LabelUnknown</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/LectureFonctionCVIPCSETTERS -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/LectureFonctionCVIPCSETTERS">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Proc%C3%A9dureOp%C3%A9rationnelle"/>
+        <rdfs:label xml:lang="fr">LectureFonctionCVIPCSETTERS</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/LecturePanneauCVI -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/LecturePanneauCVI">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Proc%C3%A9dureOp%C3%A9rationnelle"/>
+        <rdfs:label xml:lang="fr">LecturePanneauCVI</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/LibIMU -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/LibIMU">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">LibIMU</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Libreville -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Libreville">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/StationCNES"/>
+        <rdfs:label xml:lang="fr">Libreville</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/MAL -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/MAL">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/TrigrammeREGATES"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Malindi"/>
+        <rdfs:label xml:lang="fr">MAL</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/MIO -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/MIO">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Ecran"/>
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdfs:label xml:lang="fr">MIO</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/MSI -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/MSI">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/PhaseChronologie"/>
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdfs:label xml:lang="fr">MSI</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/MTA -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/MTA">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBrOHM0Sh5rl70ir4bq01MN"/>
+        <rdfs:label xml:lang="fr">MTA</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/MXBF -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/MXBF">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MXBF"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/MXRFNominale -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/MXRFNominale">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MXRF"/>
+        <rdfs:label xml:lang="fr">MXRFNominale</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/MXRFSecours -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/MXRFSecours">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MXRF"/>
+        <rdfs:label xml:lang="fr">MXRFSecours</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Maintenance -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Maintenance">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R8AmWxHvKL0B80wZgQz1Fgw"/>
+        <rdfs:label xml:lang="fr">Maintenance</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/MaitriseStation -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/MaitriseStation">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBrOHM0Sh5rl70ir4bq01MN"/>
+        <rdfs:label xml:lang="fr">MaitriseStation</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Malindi -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Malindi">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/StationNonCNES"/>
+        <rdfs:label xml:lang="fr">Malindi</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/MargeAvantEnregistrement -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/MargeAvantEnregistrement">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Instant"/>
+        <rdfs:label xml:lang="fr">MargeAvantEnregistrement</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/MessageAlarme -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/MessageAlarme">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/PTE"/>
+        <rdfs:label>MessageAlarme</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/MessageMiseEnFormeCVD -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/MessageMiseEnFormeCVD">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/PTE"/>
+        <rdfs:label xml:lang="fr">MessageMiseEnFormeCVD</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/MessageTransmissionCVD -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/MessageTransmissionCVD">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/PTE"/>
+        <rdfs:label xml:lang="fr">MessageTransmissionCVD</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ModeLancementR3 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/ModeLancementR3">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/ModeFonctionnementCortexR3"/>
+        <rdfs:label xml:lang="fr">ModeLancementR3</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ModeRejeuR3 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/ModeRejeuR3">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/ModeFonctionnementCortexR3"/>
+        <rdfs:label xml:lang="fr">ModeRejeuR3</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/MotSynchronisation -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/MotSynchronisation">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/BlocTrameT%C3%A9l%C3%A9mesure"/>
+        <rdfs:label xml:lang="fr">MotSynchronisation</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/NNO -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/NNO">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/TrigrammeREGATES"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/NewNorcia"/>
+        <rdfs:label xml:lang="fr">NNO</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/NTL -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/NTL">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/TrigrammeREGATES"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Natal"/>
+        <rdfs:label xml:lang="fr">NTL</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Natal -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Natal">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/StationCNES"/>
+        <rdfs:label xml:lang="fr">Natal</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/NewNorcia -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/NewNorcia">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/StationNonCNES"/>
+        <rdfs:label xml:lang="fr">New Norcia</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/OK -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/OK">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/OXYDPASV -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/OXYDPASV">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">OXYDPASV</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/PCSETTERSSET -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/PCSETTERSSET">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/PCSETTERSStation"/>
+        <rdfs:label xml:lang="fr">PCSETTERSSET</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/PCSETTERSStationN -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/PCSETTERSStationN">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/PCSETTERSStation"/>
+        <rdfs:label xml:lang="fr">PCSETTERSStationN</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/PCSETTERSStationS -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/PCSETTERSStationS">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/PCSETTERSStation"/>
+        <rdfs:label xml:lang="fr">PCSETTERSStationS</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/PTE -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/PTE">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionCortexR3"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionMXBF"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionMXRF"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionPCSETTERS"/>
+        <rdfs:label xml:lang="fr">PTE</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/PUS -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/PUS">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBjWkljTuqkU3fuNz4mpYHh"/>
+        <rdfs:label xml:lang="fr">PUS</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/PerteConfigurationR3 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/PerteConfigurationR3">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Proc%C3%A9dureOp%C3%A9rationnelle"/>
+        <rdfs:label xml:lang="fr">PerteConfigurationR3</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/PerteMaterielleR3 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/PerteMaterielleR3">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Proc%C3%A9dureOp%C3%A9rationnelle"/>
+        <rdfs:label xml:lang="fr">PerteMaterielleR3</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/PerteTelegestionR3Simulation -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/PerteTelegestionR3Simulation">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Proc%C3%A9dureOp%C3%A9rationnelle"/>
+        <rdfs:label xml:lang="fr">PerteTelegestionR3Simulation</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/PerteTelegestionR3Vol -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/PerteTelegestionR3Vol">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Proc%C3%A9dureOp%C3%A9rationnelle"/>
+        <rdfs:label xml:lang="fr">PerteTelegestionR3Vol</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Pointeur -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Pointeur">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/BlocTrameT%C3%A9l%C3%A9mesure"/>
+        <rdfs:label xml:lang="fr">Pointeur</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ProcedureAnalyseProblemeR3EtDecisionProcedureResolution -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/ProcedureAnalyseProblemeR3EtDecisionProcedureResolution">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Proc%C3%A9dureOp%C3%A9rationnelle"/>
+        <rdfs:label xml:lang="fr">ProcedureAnalyseProblemeR3EtDecisionProcedureResolution</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/RACSPASV -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/RACSPASV">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">RACSPASV</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/REGATES -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/REGATES">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Middleware"/>
+        <rdfs:label xml:lang="fr">REGATES</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/RF -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/RF">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/SignalAnalogique"/>
+        <rdfs:label xml:lang="fr">RF</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/RG -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/RG">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Chronologie"/>
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdfs:label xml:lang="fr">RG</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/RPL -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/RPL">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/R%C3%A9seauT%C3%A9l%C3%A9mesure"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/concerne"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/StationAval"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/concerne"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/StationCentrale"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdfs:label xml:lang="fr">RPL</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/RS -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/RS">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/ReedSolomon"/>
+        <rdfs:label xml:lang="fr">RS</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/RSET -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/RSET">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdfs:label xml:lang="fr">RSET</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/RT3_A6 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/RT3_A6">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/NomPaquetT%C3%A9l%C3%A9gestionR3"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Ariane6"/>
+        <rdfs:label xml:lang="fr">RT3_A6</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/RT3_VEGA -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/RT3_VEGA">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/NomPaquetT%C3%A9l%C3%A9gestionR3"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">RT3_VEGA</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ReedSolomon -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/ReedSolomon">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/BlocTrameT%C3%A9l%C3%A9mesure"/>
+        <rdfs:label xml:lang="fr">ReedSolomon</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SJM -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/SJM">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/TrigrammeREGATES"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Saint-Jean-du-Maroni"/>
+        <rdfs:label xml:lang="fr">SJM</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SS -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/SS">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdfs:label xml:lang="fr">SS</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Saint-Jean-du-Maroni -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Saint-Jean-du-Maroni">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/StationCNES"/>
+        <rdfs:label xml:lang="fr">Saint-Jean-du-Maroni</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SepCU1 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/SepCU1">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Ariane6"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">SepCU1</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SepCU2 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/SepCU2">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Ariane6"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">SepCU2</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SepCoiffe -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/SepCoiffe">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Ariane6"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">SepCoiffe</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SepESR -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/SepESR">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Ariane6"/>
+        <rdfs:label xml:lang="fr">SepESR</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SepP120 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/SepP120">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">SepP120</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SepZ9 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/SepZ9">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">SepZ9</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Seqvol.xml -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Seqvol.xml">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R7ja1pBJDGXsjRS1SEgOCE5"/>
+        <rdfs:label xml:lang="fr">Seqvol.xml</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SignalHorloge -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/SignalHorloge">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Caract%C3%A9ristiqueSignalNum%C3%A9rique"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SignalSurBruit -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/SignalSurBruit">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RCrCn9L2shYEZqUCCC1sxlq"/>
+        <owl:sameAs rdf:resource="fr/irit/ics/training/ontologies/Eb%2FN0"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Star45 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Star45">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Antenne"/>
+        <rdfs:label xml:lang="fr">Star45</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/StationTelemesureGalliot -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/StationTelemesureGalliot">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/StationCentrale"/>
+        <rdfs:label xml:lang="fr">Galliot</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Stella44 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Stella44">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Antenne"/>
+        <rdfs:label xml:lang="fr">Stella43</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SuiviMTAs -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/SuiviMTAs">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/MTA"/>
+        <rdfs:label xml:lang="fr">SuiviMTAs</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SupervisionStation -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/SupervisionStation">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBrOHM0Sh5rl70ir4bq01MN"/>
+        <rdfs:label xml:lang="fr">SupervisionStation</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SynchronisationPrimaire -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/SynchronisationPrimaire">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/TraitementDuSignalAnalogique"/>
+        <C32:A8re rdf:resource="fr/irit/ics/training/ontologies/SignalHorloge"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SynchronisationSecondaire -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/SynchronisationSecondaire">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/TraitementDuSignalNum%C3%A9rique"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SynoptiqueGalliot -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/SynoptiqueGalliot">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBjWkljTuqkU3fuNz4mpYHh"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/StationTelemesureGalliot"/>
+        <rdfs:label xml:lang="fr">SynoptiqueGalliot</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SynoptiqueStationCNES -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/SynoptiqueStationCNES">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBjWkljTuqkU3fuNz4mpYHh"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/concerne"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/StationCNES"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdfs:label xml:lang="fr">SynoptiqueStationCNES</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SynoptiqueStationNonCNES -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/SynoptiqueStationNonCNES">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBjWkljTuqkU3fuNz4mpYHh"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/concerne"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/StationNonCNES"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdfs:label xml:lang="fr">SynoptiqueStationNonCNES</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/TA -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/TA">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBrOHM0Sh5rl70ir4bq01MN"/>
+        <rdfs:label xml:lang="fr">TA</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/TD -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/TD">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Instant"/>
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdfs:label xml:lang="fr">TD</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/TSSPE -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/TSSPE">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:contient rdf:resource="fr/irit/ics/training/ontologies/ValeurSignalSurBruit"/>
+        <ontologies:contient rdf:resource="fr/irit/ics/training/ontologies/NombreTramesRe%C3%A7ues"/>
+        <rdfs:label xml:lang="fr">TSSPE</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/TempsStation -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/TempsStation">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/TempsStation"/>
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/TestAccrochage -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/TestAccrochage">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/PhaseChronologie"/>
+        <rdfs:label xml:lang="fr">TestAccrochage</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Toulouse -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Toulouse">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/StationCNES"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/CST"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/CTTM"/>
+        <rdfs:label xml:lang="fr">Toulouse</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/TrameCCSDS -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/TrameCCSDS">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/SignalNum%C3%A9rique"/>
+        <rdfs:label xml:lang="fr">TrameCCSDS</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/TransmissionCVDOFF -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/TransmissionCVDOFF">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">TransmissionCVDOFF</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/TransmissionCVDON -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/TransmissionCVDON">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">TransmissionCVDON</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/UCTM -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/UCTM">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/%C3%89metteurT%C3%A9l%C3%A9mesurePrincipal"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/estUtilis%C3%A9Pour"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/Lanceur"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdfs:label xml:lang="fr">UCTM</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ValeurSignalSurBruit -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/ValeurSignalSurBruit">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/SignalSurBruit"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Variable -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Variable">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/TypeDeVariabilit%C3%A9"/>
+        <rdfs:label xml:lang="fr">Variable</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Vega-C -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Vega-C">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RCLuyC6hwlIGLAIY3dF3Msw"/>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1st Payload Separation</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2nd Payload Separation</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AVUM+ 1 Cut-Off</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AVUM+ 1 Start</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AVUM+ 2 Cut-off</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AVUM+ 2 Start</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AVUM+ 3 Cut-Off</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AVUM+ 3 Start</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AVUM+ 4 Cut-Off</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AVUM+ 4 Start</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AVUM+ 5 Start</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AVUM+5 Cut-off</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">End of Mission</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Faring separration</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IMU Start</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">P120 Motor Start</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">P120 Separation</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pass Fuel</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pass Gaz</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pass Oxy</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pass Racs</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Z40 Motor Start</C31:A8nement>
+        <C31:A8nement rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Z9 Separation</C31:A8nement>
+        <rdfs:label xml:lang="fr">Vega-C</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Vol -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Vol">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/PhaseChronologie"/>
+        <rdfs:label xml:lang="fr">Vol</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ZoneStandard -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/ZoneStandard">
+        <rdfs:label xml:lang="fr">ZoneStandard</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/campagne.xml -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/campagne.xml">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R7ja1pBJDGXsjRS1SEgOCE5"/>
+        <rdfs:label xml:lang="fr">campagne.xml</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/%C3%89tatEnCours -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/%C3%89tatEnCours">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">ÉtatEnCours</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/%C3%89tatNonRedond%C3%A9 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/%C3%89tatNonRedond%C3%A9">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">ÉtatNonRedondé</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/1stAllAV -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/1stAllAV">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">1stAllAV</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/1stExtAV -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/1stExtAV">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">1stExtAV</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/2ndAllAV -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/2ndAllAV">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">2ndAllAV</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/2ndExtAV -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/2ndExtAV">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">2ndExtAV</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/3rdAllAV -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/3rdAllAV">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">3rdAllAV</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/3rdExtAV -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/3rdExtAV">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">3rdExtAV</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/4thAllAV -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/4thAllAV">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">4thAllAV</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/4thExtAV -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/4thExtAV">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/MessageDeD%C3%A9commutation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Vega-C"/>
+        <rdfs:label xml:lang="fr">4thExtAV</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CalculsRS%C3%89chou%C3%A9s -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CalculsRS%C3%89chou%C3%A9s">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/CalculReedSolomon"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/CelluleRS"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Erreur"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/RS"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CalculsRSR%C3%A9ussis -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CalculsRSR%C3%A9ussis">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/CalculReedSolomon"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/CelluleRS"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/OK"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/RS"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CanalT%C3%A9l%C3%A9mesurePrincipale -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CanalT%C3%A9l%C3%A9mesurePrincipale">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/UCTM"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionPCSETTERS"/>
+        <rdfs:label xml:lang="fr">CanalTélémesurePrincipale</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/CanalT%C3%A9l%C3%A9mesureSuppl%C3%A9mentaire -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/CanalT%C3%A9l%C3%A9mesureSuppl%C3%A9mentaire">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/KASSAV"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionPCSETTERS"/>
+        <rdfs:label xml:lang="fr">CanalTélémesureSupplémentaire</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/ChronologieN%C3%A9gative -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/ChronologieN%C3%A9gative">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Chronologie"/>
+        <rdfs:label xml:lang="fr">ChronologieNégative</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Cr%C3%A9neauARC -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Cr%C3%A9neauARC">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Cr%C3%A9neau"/>
+        <rdfs:label xml:lang="fr">CréneauARC</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Cr%C3%A9neauEM -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Cr%C3%A9neauEM">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Cr%C3%A9neau"/>
+        <rdfs:label xml:lang="fr">CréneauEM</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Cr%C3%A9neauMEG -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Cr%C3%A9neauMEG">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Cr%C3%A9neau"/>
+        <rdfs:label xml:lang="fr">CréneauMEG</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Cr%C3%A9neauMEM -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Cr%C3%A9neauMEM">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Cr%C3%A9neau"/>
+        <rdfs:label xml:lang="fr">CréneauMEM</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Cr%C3%A9neauMEV -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Cr%C3%A9neauMEV">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Cr%C3%A9neau"/>
+        <rdfs:label xml:lang="fr">CréneauMEV</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Cr%C3%A9neauMFB -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Cr%C3%A9neauMFB">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Cr%C3%A9neau"/>
+        <rdfs:label xml:lang="fr">CréneauMFB</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Cr%C3%A9neauMFS -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Cr%C3%A9neauMFS">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Cr%C3%A9neau"/>
+        <rdfs:label xml:lang="fr">CréneauMFS</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Cr%C3%A9neauMRG -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Cr%C3%A9neauMRG">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Cr%C3%A9neau"/>
+        <rdfs:label xml:lang="fr">CréneauMRG</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Cr%C3%A9neauMTA -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Cr%C3%A9neauMTA">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Cr%C3%A9neau"/>
+        <rdfs:label xml:lang="fr">CréneauMTA</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Cr%C3%A9neauMTB -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Cr%C3%A9neauMTB">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Cr%C3%A9neau"/>
+        <rdfs:label xml:lang="fr">CréneauMTB</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Cr%C3%A9neauMTG -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Cr%C3%A9neauMTG">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Cr%C3%A9neau"/>
+        <rdfs:label xml:lang="fr">CréneauMTG</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Cr%C3%A9neauMVG -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Cr%C3%A9neauMVG">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Cr%C3%A9neau"/>
+        <rdfs:label xml:lang="fr">CréneauMVG</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Cr%C3%A9neauSEC -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Cr%C3%A9neauSEC">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Cr%C3%A9neau"/>
+        <rdfs:label xml:lang="fr">CréneauSEC</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Cr%C3%A9neauSED -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Cr%C3%A9neauSED">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Cr%C3%A9neau"/>
+        <rdfs:label xml:lang="fr">CréneauSED</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Cr%C3%A9neauTAA -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Cr%C3%A9neauTAA">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Cr%C3%A9neau"/>
+        <rdfs:label xml:lang="fr">CréneauTAA</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Cr%C3%A9neauTRC -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Cr%C3%A9neauTRC">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Cr%C3%A9neau"/>
+        <rdfs:label xml:lang="fr">CréneauTRC</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Cr%C3%A9neauVOL -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Cr%C3%A9neauVOL">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Cr%C3%A9neau"/>
+        <rdfs:label xml:lang="fr">CréneauVOL</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/D%C3%A9commutation -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/D%C3%A9commutation">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/TraitementDuSignalNum%C3%A9rique"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/D%C3%A9sactiv%C3%A9 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/D%C3%A9sactiv%C3%A9">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">ÉtatDésactivé</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Eb%2FN0 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Eb%2FN0">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Sigle"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/SignalSurBruit"/>
+        <rdfs:label xml:lang="fr">Eb/N0</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Int%C3%A8gre -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Int%C3%A8gre">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Int%C3%A9grit%C3%A9"/>
+        <rdfs:label xml:lang="fr">Intègre</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/LabelModeT%C3%A9l%C3%A9gestion -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/LabelModeT%C3%A9l%C3%A9gestion">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/FonctionTLG"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/PTE"/>
+        <rdfs:label>LabelModeTélégestion</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/LabelProgramm%C3%A9 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/LabelProgramm%C3%A9">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">LabelProgrammé</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/LabelStopp%C3%A9 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/LabelStopp%C3%A9">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">LabelStoppé</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/MargeApr%C3%A8sEnregistrement -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/MargeApr%C3%A8sEnregistrement">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Instant"/>
+        <rdfs:label xml:lang="fr">MargeAprèsEnregistrement</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/MessageR%C3%A9ceptionCVD -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/MessageR%C3%A9ceptionCVD">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/PTE"/>
+        <rdfs:label xml:lang="fr">MessageRéceptionCVD</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/MessageT%C3%A9l%C3%A9mesure -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/MessageT%C3%A9l%C3%A9mesure">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/FluxT%C3%A9l%C3%A9mesure"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="fr/irit/ics/training/ontologies/concerne"/>
+                <owl:someValuesFrom rdf:resource="fr/irit/ics/training/ontologies/Lanceur"/>
+            </owl:Restriction>
+        </rdf:type>
+        <ontologies:contient rdf:resource="fr/irit/ics/training/ontologies/TrameCCSDS"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/NombreTramesRe%C3%A7ues -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/NombreTramesRe%C3%A7ues">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <rdfs:label xml:lang="fr">NombreTramesReçues</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/NonD%C3%A9fini -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/NonD%C3%A9fini">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">ÉtatNonDéfini</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/NonInt%C3%A8gre -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/NonInt%C3%A8gre">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/Int%C3%A9grit%C3%A9"/>
+        <rdfs:label xml:lang="fr">NonIntègre</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Pr%C3%A9paration -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Pr%C3%A9paration">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R8AmWxHvKL0B80wZgQz1Fgw"/>
+        <rdfs:label xml:lang="fr">Préparation</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Pr%C3%A9parationCVDOFF -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Pr%C3%A9parationCVDOFF">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">PréparationCVDOFF</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Pr%C3%A9parationCVDON -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Pr%C3%A9parationCVDON">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">PréparationCVDON</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/R%C3%A9ceptionCVDOFF -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/R%C3%A9ceptionCVDOFF">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">RéceptionCVDOFF</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/R%C3%A9ceptionCVDON -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/R%C3%A9ceptionCVDON">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">RéceptionCVDON</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SynchronisationPrimaire%C3%89chou%C3%A9e -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/SynchronisationPrimaire%C3%89chou%C3%A9e">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/CelluleFirstSynchronisation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Erreur"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/SynchronisationPrimaire"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/SynchronisationPrimaireR%C3%A9ussie -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/SynchronisationPrimaireR%C3%A9ussie">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/CelluleFirstSynchronisation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/OK"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/SynchronisationPrimaire"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Synth%C3%A8se -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Synth%C3%A8se">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBjWkljTuqkU3fuNz4mpYHh"/>
+        <rdfs:label xml:lang="fr">Synthèse</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionCortexR3 -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionCortexR3">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/CortexR3N"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/CortexR3S"/>
+        <rdfs:label xml:lang="fr">TélégestionCortexR3</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionEquipements -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionEquipements">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/FonctionTLG"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionCortexR3"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionMXBF"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionMXRF"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionPCSETTERS"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionTempsStation"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9supervisionAntenne"/>
+        <rdfs:label xml:lang="fr">TélégestionEquipements</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionFree -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionFree">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/ModeT%C3%A9l%C3%A9gestion"/>
+        <rdfs:label xml:lang="fr">TélégestionFree</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionMXBF -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionMXBF">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/MXBF"/>
+        <rdfs:label xml:lang="fr">TélégestionMXBF</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionMXRF -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionMXRF">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/MXRFNominale"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/MXRFSecours"/>
+        <rdfs:label xml:lang="fr">TélégestionMXRF</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionPCSETTERS -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionPCSETTERS">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/PCSETTERSStationN"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/PCSETTERSStationS"/>
+        <rdfs:label xml:lang="fr">TélégestionPCSETTERS</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionRemote -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionRemote">
+        <rdf:type rdf:resource="fr/irit/ics/training/ontologies/ModeT%C3%A9l%C3%A9gestion"/>
+        <rdfs:label xml:lang="fr">TélégestionRemote</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionTempsStation -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9gestionTempsStation">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/TempsStation"/>
+        <rdfs:label xml:lang="fr">TélégestionTempsStation</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9supervisionAntenne -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/T%C3%A9l%C3%A9supervisionAntenne">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RBmARj41eCm9n98yPo1RE6i"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/AntenneAval"/>
+        <ontologies:concerne rdf:resource="fr/irit/ics/training/ontologies/Stella44"/>
+        <rdfs:label xml:lang="fr">TélésupervisionAntenne</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- fr/irit/ics/training/ontologies/Voyant%C3%89tatCVD -->
+
+    <owl:NamedIndividual rdf:about="fr/irit/ics/training/ontologies/Voyant%C3%89tatCVD">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R3WjnX0t2HeXxEuCcmECIH"/>
+        <rdfs:label xml:lang="fr">VoyantÉtatCVD</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R83E55oGHeiQejfz5mnUOao -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/R83E55oGHeiQejfz5mnUOao">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R9D3jYxcuACuoo0IBU2Amit"/>
+        <rdfs:label xml:lang="fr">IP</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R91IMU8SsnG4qxk08aRaHpj -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/R91IMU8SsnG4qxk08aRaHpj">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RafwhU4ISfHCZfNXHeAOiV"/>
+        <rdfs:label xml:lang="fr">IRIG</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RCBVrYPWVws29WB0dTeipKW -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/RCBVrYPWVws29WB0dTeipKW">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R86C7dViIdNKHfdCKhdMcQN"/>
+        <rdfs:label xml:lang="fr">SETTERS</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RCC4C9N0nLr2x2NP7d9uRmx -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/RCC4C9N0nLr2x2NP7d9uRmx">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RCo2cNpEDxF5ih99j069yXJ"/>
+        <rdfs:label>CentreSpatialGuyanais</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RCgMV3Qz8p33OtgsEBEqfLG -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/RCgMV3Qz8p33OtgsEBEqfLG">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R9D3jYxcuACuoo0IBU2Amit"/>
+        <rdfs:label xml:lang="fr">HDLC</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotations
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="fr/irit/ics/training/ontologies/CelluleRS">
+        <rdfs:label xml:lang="fr">CelluleRS</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="fr/irit/ics/training/ontologies/FonctionCVD">
+        <rdfs:label xml:lang="fr">FonctionCVD</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="fr/irit/ics/training/ontologies/FonctionCVI">
+        <rdfs:label xml:lang="fr">FonctionCVI</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="fr/irit/ics/training/ontologies/FonctionDEC">
+        <rdfs:label xml:lang="fr">FonctionDEC</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="fr/irit/ics/training/ontologies/FonctionENRSS">
+        <rdfs:label xml:lang="fr">FonctionENRSS</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="fr/irit/ics/training/ontologies/FonctionENRTM">
+        <rdfs:label xml:lang="fr">FonctionENRTM</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="fr/irit/ics/training/ontologies/MXBF">
+        <rdfs:label xml:lang="fr">MXBF</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="fr/irit/ics/training/ontologies/OK">
+        <rdfs:label xml:lang="fr">OK</rdfs:label>
+        <rdfs:label xml:lang="fr">ÉtatOK</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="fr/irit/ics/training/ontologies/SignalHorloge">
+        <rdfs:label xml:lang="fr">SignalHorloge</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="fr/irit/ics/training/ontologies/SignalSurBruit">
+        <rdfs:label xml:lang="fr">SignalSurBruit</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="fr/irit/ics/training/ontologies/SynchronisationPrimaire">
+        <rdfs:label xml:lang="fr">SynchronisationPrimaire</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="fr/irit/ics/training/ontologies/SynchronisationSecondaire">
+        <rdfs:label xml:lang="fr">SynchronisationSecondaire</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="fr/irit/ics/training/ontologies/TempsStation">
+        <rdfs:label xml:lang="fr">TempsStation</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="fr/irit/ics/training/ontologies/ValeurSignalSurBruit">
+        <rdfs:label xml:lang="fr">ValeurSignalSurBruit</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="fr/irit/ics/training/ontologies/CalculsRS%C3%89chou%C3%A9s">
+        <rdfs:label xml:lang="fr">CalculsRSÉchoués</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="fr/irit/ics/training/ontologies/CalculsRSR%C3%A9ussis">
+        <rdfs:label xml:lang="fr">CalculsRSRéussis</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="fr/irit/ics/training/ontologies/D%C3%A9commutation">
+        <rdfs:label xml:lang="fr">Décommutation</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="fr/irit/ics/training/ontologies/MessageT%C3%A9l%C3%A9mesure">
+        <rdfs:label xml:lang="fr">MessageTélémesure</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="fr/irit/ics/training/ontologies/SynchronisationPrimaire%C3%89chou%C3%A9e">
+        <rdfs:label xml:lang="fr">SynchronisationPrimaireÉchouée</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="fr/irit/ics/training/ontologies/SynchronisationPrimaireR%C3%A9ussie">
+        <rdfs:label xml:lang="fr">SynchronisationPrimaireRéussie</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="wptmp:entity#GAL">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GAL</rdfs:label>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.13) https://github.com/owlcs/owlapi -->
+
